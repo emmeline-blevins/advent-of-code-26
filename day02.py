@@ -10,8 +10,6 @@ with open(os.getcwd() + "\\inputDay2.txt", "r") as input:
     for line in input:
         program = line.strip()
 
-x = pattern[1:]
-
 sum = pattern[1:].index(program[0]) + 1
 
 for i in range(len(program) - 1):
